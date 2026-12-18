@@ -1,0 +1,2 @@
+Mode,Model,Records,Areas,MAE,RMSE,R2
+Water Demand Estimation,Extra Trees,193,20,153.69056495034195,218.7689580746714,0.4262170086380044

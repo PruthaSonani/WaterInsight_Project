@@ -1,0 +1,2 @@
+Mode,Model,Records,Areas,MAE,RMSE,R2
+Historical Demand Forecasting,Extra Trees,180,19,45.85808935188336,71.85106553310341,0.9275164252870656

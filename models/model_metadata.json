@@ -1,0 +1,235 @@
+{
+  "selected_model": "Extra Trees",
+  "forecast": {
+    "file": "models/forecast_model.joblib",
+    "target": "log(L/person/day \u00f7 same month last year)",
+    "features": [
+      "avg_household_size",
+      "single_family_pct",
+      "small_multifamily_pct",
+      "apartment_pct",
+      "avg_temp_c",
+      "rainfall_mm",
+      "humidity_pct",
+      "log_rain",
+      "heat_above_20",
+      "heat_x_house_share",
+      "dry_heat",
+      "vpd_from_inputs",
+      "log_population",
+      "log_households",
+      "log_same_month_last_year",
+      "log_prev12_avg",
+      "seasonal_index"
+    ],
+    "inputs": [
+      "population",
+      "households",
+      "single_family_pct",
+      "small_multifamily_pct",
+      "apartment_pct",
+      "avg_temp_c",
+      "rainfall_mm",
+      "humidity_pct",
+      "prev12_avg_lpcd",
+      "same_month_last_year_lpcd"
+    ],
+    "params": {
+      "bootstrap": false,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 15,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 300,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "interval_log": [
+      -0.146116477736709,
+      0.15113733572994273
+    ],
+    "training_records": 4792,
+    "training_areas": 157,
+    "training_period": "2024-01 to 2026-08",
+    "input_ranges": {
+      "population": {
+        "min": 7746.0,
+        "max": 3868811.0,
+        "median": 52558.0
+      },
+      "households": {
+        "min": 3476.077639751553,
+        "max": 1473551.8985641638,
+        "median": 17160.716196569298
+      },
+      "single_family_pct": {
+        "min": 23.161029150936315,
+        "max": 96.91426459719142,
+        "median": 72.57159254613359
+      },
+      "small_multifamily_pct": {
+        "min": 0.4434589800443457,
+        "max": 17.190338725790404,
+        "median": 8.111171524759527
+      },
+      "apartment_pct": {
+        "min": 2.230861795310331,
+        "max": 66.67438856163594,
+        "median": 18.21922933034044
+      },
+      "avg_temp_c": {
+        "min": -1.37,
+        "max": 37.56,
+        "median": 16.22
+      },
+      "rainfall_mm": {
+        "min": 0.0,
+        "max": 354.38,
+        "median": 9.92
+      },
+      "humidity_pct": {
+        "min": 15.88,
+        "max": 94.04,
+        "median": 64.79
+      },
+      "prev12_avg_lpcd": {
+        "min": 117.13744344397374,
+        "max": 697.6082858248828,
+        "median": 315.2617076270452
+      },
+      "same_month_last_year_lpcd": {
+        "min": 64.23161271641486,
+        "max": 1415.0260923636542,
+        "median": 279.436604534406
+      },
+      "avg_household_size": {
+        "min": 1.883906931652933,
+        "max": 5.335051546391752,
+        "median": 2.925935202994173
+      },
+      "seasonal_ratio": {
+        "min": 0.2861706077109035,
+        "max": 2.323295990894871,
+        "median": 0.9703919105998329
+      }
+    },
+    "range_coverage_2026": 0.7722222222222223
+  },
+  "benchmark": {
+    "file": "models/estimation_model.joblib",
+    "target": "L/household/day",
+    "features": [
+      "avg_household_size",
+      "single_family_pct",
+      "small_multifamily_pct",
+      "apartment_pct",
+      "avg_temp_c",
+      "rainfall_mm",
+      "humidity_pct",
+      "log_rain",
+      "heat_above_20",
+      "heat_x_house_share",
+      "dry_heat",
+      "vpd_from_inputs",
+      "log_population",
+      "log_households"
+    ],
+    "inputs": [
+      "population",
+      "households",
+      "single_family_pct",
+      "small_multifamily_pct",
+      "apartment_pct",
+      "avg_temp_c",
+      "rainfall_mm",
+      "humidity_pct"
+    ],
+    "params": {
+      "bootstrap": false,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 15,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 160,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "interval_log": [
+      -0.36519422444556243,
+      0.2768227073690359
+    ],
+    "training_records": 5451,
+    "training_areas": 125,
+    "training_period": "2023-01 to 2026-08",
+    "input_ranges": {
+      "population": {
+        "min": 8036.0,
+        "max": 3953941.0,
+        "median": 49779.0
+      },
+      "households": {
+        "min": 3495.6832487309644,
+        "max": 1505976.1945881278,
+        "median": 16884.5827272677
+      },
+      "single_family_pct": {
+        "min": 23.161029150936315,
+        "max": 96.91426459719142,
+        "median": 73.83257403189067
+      },
+      "small_multifamily_pct": {
+        "min": 0.4434589800443457,
+        "max": 17.190338725790404,
+        "median": 7.945922776053044
+      },
+      "apartment_pct": {
+        "min": 2.230861795310331,
+        "max": 66.67438856163594,
+        "median": 17.548357738918497
+      },
+      "avg_temp_c": {
+        "min": 3.49,
+        "max": 37.56,
+        "median": 15.76
+      },
+      "rainfall_mm": {
+        "min": 0.0,
+        "max": 401.45,
+        "median": 12.3
+      },
+      "humidity_pct": {
+        "min": 15.88,
+        "max": 91.9,
+        "median": 65.98
+      },
+      "avg_household_size": {
+        "min": 1.883906931652933,
+        "max": 5.335051546391752,
+        "median": 2.9336749217193283
+      }
+    },
+    "range_coverage_2026": 0.5181347150259067
+  },
+  "sklearn_version": "1.8.0",
+  "estimation_model": "Extra Trees"
+}

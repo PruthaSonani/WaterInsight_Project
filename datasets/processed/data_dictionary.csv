@@ -1,0 +1,29 @@
+column,description,role,unit
+area,Water-service or city-matched area identifier,Grouping only,text
+county,County for original areas or service area indicator,Overview only,text
+date,Monthly reporting period,Split only,date
+year,Calendar year,Split only,year
+month,Calendar month,Analytics only,month
+season,Season of reporting,Analytics only,text
+days_in_month,Actual reporting days,Target calculation,days
+partition,Development or prior/fresh audit,Split only,text
+source,Original or independent cohort,Audit only,text
+geo_housing_estimate,Service-area aligned housing estimate used,Audit only,boolean
+population,Reported population served,Input,people
+households,Estimated occupied households,Input,households
+avg_household_size,Population divided by households,Engineered,people per household
+single_family_pct,Individual homes share normalized across three modeled types,Input,percent
+small_multifamily_pct,Share of 2–4 unit buildings normalized,Input,percent
+apartment_pct,Share of 5+ unit buildings normalized,Input,percent
+avg_temp_c,Monthly mean temperature,Input,deg C
+rainfall_mm,Monthly precipitation sum,Input,mm
+humidity_pct,Mean relative humidity,Input,percent
+latitude,Reference position,Analytics only,degrees
+longitude,Reference position,Analytics only,degrees
+residential_litres,Reported residential delivery volume converted to litres,Target calculation,L/month
+lpcd,Daily litres per served person,Forecast target (as change from same month last year),L/person/day
+lphd,Daily litres per estimated occupied household,Benchmark model target,L/household/day
+daily_m3,Daily residential consumption,Derived target,m3/day
+monthly_30day_m3,Standardized daily consumption times thirty,Derived target,m3/30 days
+prev12_avg_lpcd,Mean L/person/day over 12 preceding reports within a 14-month window (blank if history is invalid); both forecast history inputs require 12 consecutive months,Forecast input (history),L/person/day
+same_month_last_year_lpcd,L/person/day of the same area exactly 12 months earlier (blank when unavailable),Forecast input (history),L/person/day
